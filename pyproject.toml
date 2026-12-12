@@ -1,0 +1,18 @@
+[project]
+name = "arizona-rp-cheats"
+version = "0.3.0"
+description = "Sample preset printer for Arizona RP"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arizona-rp-cheats = "arizona_rp_cheats.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 42zj-d01d
+# dx2jeb

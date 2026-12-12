@@ -1,0 +1,16 @@
+{
+  "build": "jsg3-cda4ce",
+  "stack": [
+    "javascript",
+    "python",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 585,
+  "rev": "wyxz-c2a8"
+}
+# bw3pk3

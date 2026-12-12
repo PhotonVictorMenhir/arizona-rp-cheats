@@ -1,0 +1,5 @@
+# runtime pins for arizona-rp-cheats (jsg3-cda4ce)
+click>=8,<9
+tomli; python_version < '3.11'
+# v8wh-927b
+# 9nvtwj

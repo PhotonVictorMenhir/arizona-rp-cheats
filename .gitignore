@@ -1,0 +1,9 @@
+# jsg3-cda4ce
+.venv/
+*.lock.bak
+*.log
+*.pyc
+node_modules/
+.DS_Store
+# rdkh-5eef
+# t3h3qe
